@@ -1,0 +1,177 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page background */
+.signup-bg {
+    height: 100vh;
+    width: 100vw;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.75)
+        ),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Main container */
+.signup-container {
+    display: grid;
+    grid-template-rows: 10% 86%;
+    height: 90vh;
+    width: 420px;
+    margin: 60px auto;
+    padding: 20px;
+    background: rgba(20, 20, 20, 0.95);
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.25);
+    color: #fff;
+}
+
+/* Title */
+.signup-container h3 {
+    text-align: center;
+    margin: 0;
+    margin-bottom: 15px;
+    font-size: 28px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ff2c2c;
+}
+
+.form-signup {
+    display: grid;
+    grid-template-rows: 70% 10% 10% 10%;
+    gap: 5px;
+}
+
+.form-group-container-signup {
+    display: grid;
+    grid-template-rows: 15% 15% 15% 15% 15% 15% 15% 2%;
+    gap: 10px;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+/* Form group */
+.form-group-signup {
+    height: 100%;
+}
+
+/* Labels */
+.form-group-signup label {
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* Inputs */
+.form-group-signup input {
+    padding: 10px;
+    width: 100%;
+    margin-top: 6px;
+    padding: 5px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background-color: #111;
+    color: #fff;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Input focus */
+.form-group-signup input:focus {
+    border-color: #ff2c2c;
+    box-shadow: 0 0 5px rgba(255, 44, 44, 0.6);
+}
+
+/* Error state */
+.form-group-signup.error input {
+    border-color: #ff2c2c;
+}
+
+/* Button */
+.button-signup {
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    background: linear-gradient(135deg, #ff2c2c, #c40000);
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    vertical-align: center;
+    transition: all 0.3s ease;
+}
+
+/* Button hover */
+.button-signup:hover {
+    background: linear-gradient(135deg, #ff4c4c, #ff0000);
+    transform: translateY(-1px);
+    box-shadow: 0 5px 15px rgba(255, 0, 0, 0.4);
+}
+
+/* Button active */
+.button-signup:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+
+/* Error message (optional if you add text later) */
+.error-message-signup {
+    display: grid;
+    align-content: center;
+    color: #ff2c2c;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Success message */
+.success-message {
+    margin-top: 10px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #00ff88;
+    background: rgba(0, 255, 136, 0.1);
+    border: 1px solid rgba(0, 255, 136, 0.4);
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.25);
+}
+
+.success-message::before {
+    content: "✔️ ";
+}
+
+/* Auth redirect link */
+.auth-link-signup {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 14px;
+    color: #bbb;
+}
+
+/* Link style */
+.auth-link-signup a {
+    color: #ff2c2c;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 4px;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.auth-link-signup a:hover {
+    color: #ff5555;
+    text-shadow: 0 0 6px rgba(255, 44, 44, 0.8);
+    text-decoration: underline;
+}

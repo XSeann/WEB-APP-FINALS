@@ -1,0 +1,211 @@
+.profile-container {
+    display: grid;
+    grid-template-rows: 10% 90%;
+    background-color: #f4f6f8;
+    min-height: 100vh;
+    width: 100vw;
+    overflow-x: hidden;  
+}
+
+.profile-body {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.profile-title {
+    margin-bottom: 20px;
+    font-size: 26px;
+    color: #333;
+}
+
+/* Order card */
+.order-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* Header */
+.order-header {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 12px;
+}
+
+.order-image {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.order-info h3 {
+    margin: 0;
+    color: #222;
+}
+
+.order-price {
+    color: #2c7be5;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.order-status {
+    font-size: 14px;
+}
+
+.order-status.ok {
+    color: green;
+}
+
+.order-status.pending {
+    color: orange;
+}
+
+/* Details */
+.order-details {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #555;
+}
+
+.order-details p {
+    margin: 4px 0;
+}
+
+/* Actions */
+.order-actions {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+/* Buttons */
+.btn {
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn.primary {
+    background-color: #2c7be5;
+    color: #fff;
+}
+
+.btn.danger {
+    background-color: #e5533d;
+    color: #fff;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* Review box */
+.order-review-box {
+    margin-top: 15px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+
+.order-review-stars {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+    .container {
+        position: relative;
+        cursor: pointer;
+        user-select: none;
+    }
+
+        .container input {
+            position: absolute;
+            opacity: 0;
+            cursor: pointer;
+            height: 0;
+            width: 0;
+        }
+
+        .star {
+            height: 25px;
+            width: 25px;
+            background-color: #eee;
+        }
+
+        .container:hover input ~ .star {
+            background-color: #ccc;
+        }
+
+        .container input:checked ~ .star {
+            background-color: #2196F3;
+        }
+
+.itemReview {
+    width: 100%;
+    min-height: 80px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    resize: vertical;
+}
+
+.review-err {
+    margin-top: 8px;
+    color: red;
+    font-size: 13px;
+}
+
+.review-success {
+  margin-top: 12px;
+  padding: 10px;
+  background: #e7f8ee;
+  color: #1e7e34;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.submit-review-btn {
+    margin-top: 10px;
+    background-color: #28a745;
+    color: white;
+}
+
+/* Review Box Done*/
+
+.star-done-fill {
+    background-color: #2196F3;
+    height: 25px;
+    width: 25px;
+}
+
+.star-done-nofill {
+    background-color: #eee;
+    height: 25px;
+    width: 25px;
+}
+
+.review-done-txt {
+    width: 100%;
+    min-height: 80px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Empty state */
+.orders-empty {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 18px;
+    color: #777;
+}

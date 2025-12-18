@@ -1,0 +1,158 @@
+.item-container {
+    display: grid;
+    grid-template-rows: 10% 90%;
+    background: #f4f6f8;
+    min-height: 100vh;
+    width: 100vw;
+    overflow-x: hidden;
+}
+
+.item-detail {
+  max-width: 1000px;
+  margin: auto;
+  padding: 25px;
+}
+
+/* Top layout */
+.item-top {
+  display: flex;
+  gap: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.item-image-large {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-info h2 {
+  margin-bottom: 8px;
+}
+
+.item-price {
+  font-size: 24px;
+  color: #2c7be5;
+  font-weight: bold;
+}
+
+.item-meta p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.item-class {
+  font-style: italic;
+  color: #777;
+}
+
+/* Buy section */
+.item-buy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.item-buy button {
+  width: 35px;
+  height: 35px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+}
+
+.item-quantity {
+  min-width: 30px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.buy-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  background: #28a745;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.buy-btn:hover {
+  opacity: 0.9;
+}
+
+/* Success & error boxes */
+.buy-success {
+  margin-top: 12px;
+  padding: 10px;
+  background: #e7f8ee;
+  color: #1e7e34;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.buy-error {
+  margin-top: 12px;
+  padding: 10px;
+  background: #fdecea;
+  color: #c82333;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Description */
+.item-description-box {
+  margin-top: 25px;
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+}
+
+.item-description-box h3 {
+  margin-bottom: 10px;
+}
+
+/* Reviews */
+.item-reviews {
+  margin-top: 25px;
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+}
+
+.item-review {
+  border-top: 1px solid #eee;
+  padding: 12px 0;
+}
+
+.item-review:first-child {
+  border-top: none;
+}
+
+.review-email {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.review-txt {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #444;
+}
+
+.no-reviews {
+  text-align: center;
+  color: #777;
+  margin-top: 10px;
+}

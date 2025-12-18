@@ -1,0 +1,22 @@
+html, body, #root, .App {
+  margin: 0;
+  height: 100%;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(20, 20, 20, 0.95);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff2c2c;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff4c4c;
+  cursor: pointer;
+}

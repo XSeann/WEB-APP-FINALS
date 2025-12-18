@@ -1,0 +1,107 @@
+/* NAVBAR BASE */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background: #111;
+  color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* SECTIONS */
+.nav-left {
+  flex: 1;
+}
+
+.nav-center {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.nav-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+}
+
+/* TITLE */
+.nav-title {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* LINKS */
+.nav-link {
+  color: white;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.nav-link:hover {
+  background: linear-gradient(135deg, #ff4c4c, #ff0000);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(255,0,0,0.4);
+}
+
+/* PROFILE */
+.nav-profile {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.25s;
+}
+
+.nav-profile img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: white;
+}
+
+.nav-profile span {
+  font-size: 12px;
+}
+
+.nav-profile:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+/* LOGOUT */
+.nav-logout {
+  background: transparent;
+  border: 1px solid #ff4c4c;
+  color: #ff4c4c;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.nav-logout:hover {
+  background: #ff4c4c;
+  color: white;
+  box-shadow: 0 5px 15px rgba(255,0,0,0.4);
+}
+
+/* ADMIN VS CUSTOMER (OPTIONAL) */
+.admin-navbar {
+  background: #0d0d0d;
+}
+
+.customer-navbar {
+  background: #111;
+}
